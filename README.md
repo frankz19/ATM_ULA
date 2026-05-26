@@ -12,7 +12,7 @@ El sistema del cajero puede ser ejecutado en dos modalidades diferentes según t
 ## Requisitos Previos
 
 - Python 3.x instalado en el sistema.
-- Acceso a una terminal (macOS/Linux) o línea de comandos.
+- Acceso a una terminal (macOS/Linux/Windows) o línea de comandos.
 
 ## Instalación y Configuración
 
