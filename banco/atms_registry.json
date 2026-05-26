@@ -1,0 +1,12 @@
+{
+  "CAJERO_01": {
+    "secret_hash": "dc0360ff7ec5f0d1b2f9a4a4962d936ec474809a53ef137156317788405cdfad",
+    "location": "Universidad de Los Andes - FACES",
+    "status": "ACTIVE"
+  },
+  "CAJERO_02": {
+    "secret_hash": "4af7d27703d36cd8b6a79fae1e3260d5ce82c8d407bba49fdbed5f46a6955aa0",
+    "location": "Universidad de Los Andes - Ingeniería",
+    "status": "ACTIVE"
+  }
+}

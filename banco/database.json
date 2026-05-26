@@ -1,0 +1,16 @@
+{
+  "4111-2222-3333-4444": {
+    "pin_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "balance": 395.0,
+    "frozen_balance": 0.0,
+    "attempts": 3,
+    "blocked": false
+  },
+  "5555-6666-7777-8888": {
+    "pin_hash": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+    "balance": 10.0,
+    "frozen_balance": 0.0,
+    "attempts": 3,
+    "blocked": false
+  }
+}

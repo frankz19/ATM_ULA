@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+*.json # Opcional: Solo si no quieres subir las credenciales del chip
+.DS_Store

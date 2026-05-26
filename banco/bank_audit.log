@@ -1,0 +1,40 @@
+2026-05-25 22:29:08,897 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:29:14,743 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:30:07,274 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:32:35,578 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:32:45,031 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:33:10,138 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:33:13,720 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:33:18,836 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:33:22,691 - ERROR - SECURITY - Fallo de integridad MAC para terminal: CAJERO_01
+2026-05-25 22:35:55,381 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 22:38:38,224 - INFO - SYSTEM - [CAJERO_01] APAGADO_FORZADO (CORTE DE ENERGÍA). Inventario Físico: $18600.00
+2026-05-25 22:38:40,684 - INFO - SYSTEM - [CAJERO_01] EN LÍNEA. Inventario Físico: $18600.00
+2026-05-25 22:38:46,618 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 22:39:21,823 - INFO - SYSTEM - [CAJERO_01] APAGADO_NORMAL. Inventario Físico: $18600.00
+2026-05-25 22:56:53,009 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:03:36,579 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:06:55,327 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:11:56,346 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:12:28,082 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:17:42,847 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:23:47,358 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-25 23:29:01,954 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:10:26,517 - INFO - SYSTEM - [CAJERO_01] EN LÍNEA. Inventario Físico: $18600.00
+2026-05-26 09:11:09,816 - INFO - SYSTEM - [CAJERO_01] APAGADO_NORMAL. Inventario Físico: $18600.00
+2026-05-26 09:11:38,863 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:12:39,784 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:12:51,013 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:14:54,460 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:15:55,037 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:16:21,144 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:20:21,955 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:22:34,233 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 09:23:12,367 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 12:47:56,415 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 12:48:28,856 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 12:48:37,636 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 13:00:19,410 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 13:00:27,612 - INFO - AUTH - Card 4111-2222-3333-4444: Validando hash criptográfico desde CAJERO_01
+2026-05-26 13:00:43,368 - INFO - TX_PHASE_1 - Card 4111-2222-3333-4444: Reserva de $105.00. Estado PENDING
+2026-05-26 13:00:43,376 - INFO - TX_CLOSED_COMMIT - Card 4111-2222-3333-4444: Retiro exitoso de $105.00
